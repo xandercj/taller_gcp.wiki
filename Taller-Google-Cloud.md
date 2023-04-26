@@ -33,3 +33,5 @@ Ver: https://www.cloudskillsboost.google/focuses/3563?parent=catalog
 >> gcloud compute reset-windows-password [instance] --zone [zone] --user [username]
 *En google chrome activar Spark View (https://chrome.google.com/webstore/detail/spark-view-faster-than-an/ddnnpdbioplhcagobicknkjkbhdefjkg?hl=en) y hace clic en Launch app
 * Copie el dominio (ip pública) ,usuario,password
+
+Ver: https://www.cloudskillsboost.google/focuses/560?parent=catalog
