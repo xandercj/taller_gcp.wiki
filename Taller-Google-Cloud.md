@@ -35,7 +35,7 @@ Ver: https://www.cloudskillsboost.google/focuses/3563?parent=catalog
 * activar conexión RDP 
 
 ```
-gcloud compute instances get-serial-port-output instance-1 ```
+gcloud compute instances get-serial-port-output instance-1 
 
 seleccionar N
 ```
