@@ -35,11 +35,11 @@ Ver: https://www.cloudskillsboost.google/focuses/3563?parent=catalog
 * activar conexión RDP 
 
 ``` gcloud compute instances get-serial-port-output instance-1 
-seleccionar N ```
+seleccionar N
 
 * Resetear password
 
-```gcloud compute reset-windows-password [instance] --zone [zone] --user [username]```
+gcloud compute reset-windows-password [instance] --zone [zone] --user [username]```
 
 * En google chrome activar Spark View (https://chrome.google.com/webstore/detail/spark-view-faster-than-an/ddnnpdbioplhcagobicknkjkbhdefjkg?hl=en) y hace clic en Launch app
 * Copie el dominio (ip pública) ,usuario,password
