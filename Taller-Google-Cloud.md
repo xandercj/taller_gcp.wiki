@@ -10,7 +10,7 @@
 * >> ps auwx | grep nginx
 * Con la IP externa acceda al servidor web
 
-## **Tarea . Instalar una VM por comando**
+## **Tarea 3. Instalar una VM por comando**
 * Abra Cloud shell
 * >> gcloud compute instances create vmlab --machine-type e2-medium --zone 
 * >> gcloud compute instances create --help
