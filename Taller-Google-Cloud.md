@@ -5,9 +5,10 @@
 * Luego, haga clic en SSH para conectarse a la VM
 
 ## **Tarea 2. Instalar un servidor web en la VM**
-* >> sudo apt-get update
-* >> sudo apt-get install -y nginx
-* >> ps auwx | grep nginx
+>> ```sudo apt-get update
+sudo apt-get install -y nginx
+ps auwx | grep nginx
+```
 * Con la IP externa acceda al servidor web
 
 ## **Tarea 3. Instalar una VM por comando**
