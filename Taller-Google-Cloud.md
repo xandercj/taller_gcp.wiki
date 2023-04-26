@@ -15,3 +15,5 @@
 * >> gcloud compute instances create vmlab --machine-type e2-medium --zone 
 * >> gcloud compute instances create --help
 * Conectarse a la VM por SSH >> gcloud compute ssh vmlab --zone  
+
+Ver: https://www.cloudskillsboost.google/focuses/3563?parent=catalog
