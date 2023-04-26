@@ -25,7 +25,7 @@ Ver: https://www.cloudskillsboost.google/focuses/3563?parent=catalog
 
 # **DESPLEGAR UNA MÀQUINA VIRTUAL WIEN GCP**
 * Activar el Cloud Shell
-* ``` gcloud auth list
+``` gcloud auth list
 ```
 * Ir a la Cloud Console, luego crear una instancia VM seleccionando Compute Engine > VM Instances
 * Seleccionar region y zone, serie 
