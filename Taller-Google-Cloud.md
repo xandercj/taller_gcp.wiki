@@ -37,8 +37,9 @@ Ver: https://www.cloudskillsboost.google/focuses/3563?parent=catalog
 ```gcloud compute instances get-serial-port-output instance-1 
 
 seleccionar N
+```
 
---Resetear password
+* Resetear password
 
 gcloud compute reset-windows-password [instance] --zone [zone] --user [username]```
 
